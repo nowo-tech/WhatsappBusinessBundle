@@ -37,6 +37,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Documentation
 
 - Spec Kit baseline maps `Transport/ProfileAwareTransportInterface.php` (FR-HTTP-006; inventory 62/62) (REQ-SPECKIT-001/003).
+- Demo: Symfony 8.2.
 
 ## [1.4.0] - 2026-11-14
 
