@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 1.4.1](#to-141)
 - [To 1.4.0](#to-140)
   - [New: plug your own transport (REQ-ARCH-001 rule 5)](#new-plug-your-own-transport-req-arch-001-rule-5)
   - [Worth knowing](#worth-knowing)
@@ -20,6 +21,14 @@
 - [1.0.0](#100)
 
 ## Unreleased
+
+## To 1.4.1
+
+From **1.4.0**:
+
+```bash
+composer update nowo-tech/whatsapp-business-bundle
+```
 
 ## To 1.4.0
 
