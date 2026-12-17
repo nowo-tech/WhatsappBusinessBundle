@@ -121,8 +121,6 @@ Do not copy proprietary host code into this package. The public API is the integ
 - [Installation](docs/INSTALLATION.md)
 - [Configuration](docs/CONFIGURATION.md)
 - [Usage](docs/USAGE.md)
-  - [Architecture, SPI and DDD hosts](docs/ARCHITECTURE.md)
-  - [Host architecture: standard Symfony and DDD / hexagonal (REQ-ARCH-001)](docs/USAGE.md#host-architecture-standard-symfony-and-ddd--hexagonal-req-arch-001)
 - [Contributing](docs/CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Changelog](docs/CHANGELOG.md)
@@ -135,6 +133,8 @@ Do not copy proprietary host code into this package. The public API is the integ
 
 ### Additional documentation
 
+- [Architecture, SPI and DDD hosts](docs/ARCHITECTURE.md)
+- [Host architecture: standard Symfony and DDD / hexagonal (REQ-ARCH-001)](docs/USAGE.md#host-architecture-standard-symfony-and-ddd--hexagonal-req-arch-001)
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
 - [Demo (Symfony 8)](demo/README.md) — run `make -C demo up-symfony8` from the bundle root.
 - [Demo with FrankenPHP (development and production)](docs/DEMO-FRANKENPHP.md)
